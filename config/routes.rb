@@ -2,6 +2,7 @@ Rails.application.routes.draw do
   devise_for :users
 
   root "homes#top"
+  get "homes/about" => "homes#about"
   resources :users, only: [:index, :show, :edit, :update]
   resources :books
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
